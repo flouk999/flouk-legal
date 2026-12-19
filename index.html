@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FLOUK | Social Intelligence</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #08051f;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #00eaff;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+}
+.hero {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  background:
+  radial-gradient(circle at 20% 30%, #6d00ff66, transparent 40%),
+  radial-gradient(circle at 80% 60%, #00d9ff55, transparent 40%),
+  linear-gradient(135deg,#08051f,#160047,#08051f);
+}
+.hero h1 {
+  font-size: clamp(55px, 10vw, 100px);
+  margin: 0;
+  letter-spacing: 8px;
+  background: linear-gradient(90deg,#00f0ff,#d500ff);
+  color: transparent;
+  background-clip: text;
+}
+.hero h2 { font-size: 28px; }
+.hero p {
+  max-width: 650px;
+  line-height: 1.8;
+  color: #d3d4ed;
+  font-size: 18px;
+}
+.btn {
+  display: inline-block;
+  padding: 15px 32px;
+  margin-top: 20px;
+  border-radius: 30px;
+  background: linear-gradient(90deg,#00dfff,#bd00ff);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.features {
+  padding: 65px 8%;
+  text-align: center;
+}
+.features h2 { font-size: 35px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+.card {
+  padding: 30px;
+  border: 1px solid #493b80;
+  border-radius: 18px;
+  background: #171033;
+}
+.card h3 { color: #00eaff; }
+.card p { color: #c8c4df; line-height: 1.6; }
+footer {
+  padding: 30px;
+  text-align: center;
+  background: #050315;
+  color: #aaa;
+}
+footer a { color: #00eaff; margin: 10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">FLOUK</div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>FLOUK</h1>
+  <h2>FEEL THE MOMENT.</h2>
+  <p>
+    Entertainment · Culture · Discovery
+    <br><br>
+    FLOUK helps creators discover trends,
+    produce AI-assisted videos and manage
+    social media publishing.
+  </p>
+  <a href="#features" class="btn">EXPLORE FLOUK</a>
+</section>
+
+<section class="features" id="features">
+  <h2>Discover What's Possible</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Trend Discovery</h3>
+      <p>Discover emerging trends and creative opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>AI Video Creation</h3>
+      <p>Explore AI-assisted tools for creating engaging videos.</p>
+    </div>
+    <div class="card">
+      <h3>Social Publishing</h3>
+      <p>Organise and manage your social media publishing workflow.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 FLOUK. All rights reserved.</p>
+  <a href="terms.html">Terms of Service</a>
+  <a href="privacy.html">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
